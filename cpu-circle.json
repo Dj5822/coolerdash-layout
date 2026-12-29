@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "name": "CPU",
+  "background": "#000000",
+  "screens": [
+    {
+      "duration": 8,
+      "elements": [
+        {
+          "type": "ring",
+          "x": 0,
+          "y": 55,
+          "w": 1000,
+          "h": 890,
+          "color": "#8298d6",
+          "source": "cpu",
+          "min": 0,
+          "max": 100,
+          "ring_thickness": 26,
+          "ring_start": 270,
+          "ring_sweep": 120,
+          "segments": 1
+        },
+        {
+          "type": "text",
+          "x": 355,
+          "y": 211,
+          "w": 290,
+          "h": 125,
+          "color": "#ffffff",
+          "size": 28,
+          "font": "Roboto Black",
+          "weight": "bold",
+          "align": "center",
+          "text": "CPU"
+        },
+        {
+          "type": "value",
+          "x": 218,
+          "y": 336,
+          "w": 664,
+          "h": 328,
+          "color": "#e9f1ff",
+          "size": 120,
+          "font": "Roboto Black",
+          "weight": "bold",
+          "text": "",
+          "source": "cpu"
+        }
+      ],
+      "arrangement": "square"
+    }
+  ]
+}
+
